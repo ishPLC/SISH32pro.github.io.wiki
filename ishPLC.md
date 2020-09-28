@@ -1,4 +1,4 @@
-# The App "Serial Terminal & HMI PLC" Ver.<SISH32pro> 
+# The App "Serial Terminal & HMI PLC" Ver.SISH32pro 
 # Welcome to the SISH32pro.github.io 
 # wiki!
 
